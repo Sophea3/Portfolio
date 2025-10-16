@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women Clothing</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    section {
+      display: none;
+    }
+    section.active {
+      display: block;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    
+    <div class="logo">WOMEN CLOTHING</div>
+    <nav>
+      <ul>
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('shop')">Shop</a></li>
+        <li><a href="#" onclick="showPage('about')">About</a></li>
+        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="active">
+    <div class="hero">
+      <div class="hero-text">
+        <h1>WOMEN CLOTHING</h1>
+        <p>Find Your Unique Style</p>
+        <a href="#" class="shop-now-btn" onclick="showPage('shop')">Shop Now</a>
+      </div>
+      <div class="hero-image">
+        <div class="circle"></div>
+        <img src="model.png" alt="Model wearing dress" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop">
+  <div class="category-row">
+    <div class="category-card">
+      <img src="dress.jpg" alt="Dress" class="category-img" />
+      <button class="category-btn" onclick="showPage('dress')">Dress</button>
+    </div>
+    <div class="category-card">
+      <img src="tshirt.jpg" alt="T-Shirt" class="category-img" />
+      <button class="category-btn" onclick="showPage('tshirt')">T-Shirt</button>
+    </div>
+    <div class="category-card">
+      <img src="pants.jpg" alt="Pants" class="category-img" />
+      <button class="category-btn" onclick="showPage('pants')">Pants</button>
+    </div>
+   </div>
+  </section>
+  <!-- About Section -->
+  <section id="about">
+    <div style="text-align: center; padding: 40px;">
+      <h2>About Us</h2>
+      <p>Women Clothing is committed to bringing you modern, stylish outfits made with care and comfort.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div style="text-align: center; padding: 40px;">
+      <h2>Contact Us</h2>
+      <p>Email: Kaingsophea@gmail.com</p>
+      <p>Phone: +962378437</p>
+    </div>
+  </section>
+  <!-- Dress Section -->
+  <section id="dress">
+  <h2 style="text-align:center; margin-top: 20px;">Please choose dress here</h2>
+  <div class="product-row">
+    <div class="product-card">
+      <img src="dress1.jpg" alt="Serene Bloom Maxi" />
+      <p>Serene Bloom Maxi</p>
+      <div class="product-info-row">
+        <span>$25.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Serene Bloom Maxi', 25.99, 'dress1.jpg')">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="dress2.jpg" alt="Denim Belle" />
+      <p>Denim Belle</p>
+      <div class="product-info-row">
+        <span>$15.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Denim Belle', 15.99, 'dress2.jpg')">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="dress3.jpg" alt="Blush Ruffle Charm" />
+      <p>Blush Ruffle Charm</p>
+      <div class="product-info-row">
+        <span>$35.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Blush Ruffle Charm', 35.99, 'dress3.jpg')">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="dress4.jpg" alt="Moonlit Petal Dress" />
+      <p>Moonlit Petal Dress</p>
+      <div class="product-info-row">
+        <span>$20.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Moonlit Petal Dress', 20.99, 'dress4.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- T-Shirt Section -->
+  <section id="tshirt">
+    <h2 style="text-align:center; margin-top: 20px;">Please choose T-Shirt here</h2>
+    <div class="product-row">
+    <div class="product-card">
+      <img src="shirt1.jpg" alt="Spread Collar Shirt" />
+      <p>Spread Collar Shirt</p>
+      <div class="product-info-row">
+        <span>$12.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Spread Collar Shirt', 12.99, 'shirt1.jpg')">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="shirt2.jpg" alt="Striped oversize polo shirt" style="width: 100%; border-radius: 10px;" />
+      <p>Striped oversize polo shirt</p>
+      <div class="product-info-row">
+        <span>$10.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Striped oversize polo shirt', 10.99, 'shirt2.jpg')">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="shirt3.jpg" alt="Striped Long Sleeve T-shirt" style="width: 100%; border-radius: 10px;" />
+      <p>Striped Long Sleeve T-shirt</p>
+      <div class="product-info-row">
+        <span>$12.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Striped Long Sleeve T-shirt', 12.99, 'shirt3.jpg')">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="shirt4.jpg" alt="Crop top shirt" style="width: 100%; border-radius: 10px;" />
+      <p>Crop top shirt</p>
+      <div class="product-info-row">
+        <span>$8.99</span>
+        <span>⭐⭐⭐⭐☆</span>
+        <button class="category-btn" onclick="addToCart('Crop top shirt', 8.99, 'shirt4.jpg')">Add to Cart</button>
+      </div>
+    </div>
+    </main>
+  </section>
+
+  <!-- Pants Section -->
+  <section id="pants">
+    <h2 style="text-align:center; margin-top: 20px;">Please choose Pants here</h2>
+    <main style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; padding: 40px;">
+      <div class="product-row">
+        <div class="product-card">
+          <img src="pants1.jpg" alt="Solid Suits Pants" />
+          <p>Solid Suits Pants</p>
+          <div class="product-info-row">
+            <span>$12.99</span>
+            <span>⭐⭐⭐⭐☆</span>
+            <button class="category-btn" onclick="addToCart('Solid Suits Pants', 12.99, 'pants1.jpg')">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="pants2.jpg" alt="Blue Jean" />
+          <p>Blue Jean</p>
+          <div class="product-info-row">
+            <span>$18.99</span>
+            <span>⭐⭐⭐⭐☆</span>
+            <button class="category-btn" onclick="addToCart('Blue Jean', 18.99, 'pants2.jpg')">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="pants3.jpg" alt="Cargo Pants" />
+          <p>Cargo Pants</p>
+          <div class="product-info-row">
+            <span>$20.99</span>
+            <span>⭐⭐⭐⭐☆</span>
+            <button class="category-btn" onclick="addToCart('Cargo Pants', 20.99, 'pants3.jpg')">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="pants4.jpg" alt="Women fold straight Pants" />
+          <p>Women fold straight Pants</p>
+          <div class="product-info-row">
+            <span>$10.99</span>
+            <span>⭐⭐⭐⭐☆</span>
+            <button class="category-btn" onclick="addToCart('Women fold straight Pants', 10.99, 'pants4.jpg')">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </section>
+  <!-- Cart Section -->
+  <section id="cart">
+    <h2 style="text-align:center; margin-top: 20px;">Your Cart</h2>
+    <div id="cart-table-container" style="overflow-x:auto;">
+      <table id="cart-table" style="width:100%; border-collapse:collapse; margin-bottom:20px;">
+      <thead>
+        <tr style="background:#fbd7b2;">
+          <th style="padding:8px;">Item</th>
+          <th style="padding:8px;">Price</th>
+          <th style="padding:8px;">Size</th>
+          <th style="padding:8px;">Quantity</th>
+          <th style="padding:8px;">Total</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+    <div class="total" id="total-price" style="text-align:right; font-weight:bold;"></div>
+  </div>
+  <h3 style="margin-top:40px; text-align:center;">Checkout Information</h3>
+  <div class="checkout-form">
+  <div class="form-group">
+    <label for="address">Address</label>
+    <input type="text" id="address" placeholder="Enter your address" />
+  </div>
+  <div class="form-group">
+    <label for="card">Card Number</label>
+    <input type="text" id="card" placeholder="1234 5678 9012 3456" maxlength="19" />
+  </div>
+  <div class="form-group">
+    <label for="phone">Phone Number</label>
+    <input type="text" id="phone" placeholder="e.g. 0123456789" maxlength="15" />
+  </div>
+    <button class="pay-btn" onclick="submitOrder()">Pay Now</button>
+  </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="logo">
+      <p>WOMEN CLOTHING</p>
+    </div>
+    <div class="social-icons">
+      <h4>FOLLOW US</h4>
+      <div class="icons-row">
+        <img src="facebook.png" alt="Facebook">
+        <img src="instagram.png" alt="Instagram">
+        <img src="twitter.png" alt="Twitter">
+      </div>
+    </div>
+    <div class="footer-center">
+      <p>CONTACT</p>
+      <p>Kaingsophea@gmail.com</p>
+      <p>+962378437</p>
+    </div>
+    <div class="footer-right">
+      <p>SHOP</p>
+      <p>Products<br>Overview<br>Pricing<br>Releases</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript for page switching -->
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll('section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(pageId).classList.add('active');
+
+      document.querySelectorAll('nav a').forEach(link => {
+      link.classList.remove('active');
+    });
+
+      document.querySelectorAll('nav a').forEach(link => {
+      if (link.textContent.trim().toLowerCase() === pageId) {
+        link.classList.add('active');
+      }
+    });
+    // If cart page, render cart
+    if (pageId === 'cart') {
+      renderCart();
+    }
+
+    }
+      // Add to Cart function
+  function addToCart(name, price, image) {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push({ name, price, image });
+    localStorage.setItem("cart", JSON.stringify(cart));
+    showPage('cart');
+  }
+ // Render cart
+  function renderCart() {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  // Combine items by name for quantity
+  let cartMap = {};
+  cart.forEach(item => {
+    if (!cartMap[item.name]) {
+      cartMap[item.name] = { ...item, quantity: 1 };
+    } else {
+      cartMap[item.name].quantity += 1;
+    }
+  });
+  let cartArr = Object.values(cartMap);
+
+  const cartContainer = document.getElementById("cart-items");
+  const totalContainer = document.getElementById("total-price");
+  cartContainer.innerHTML = "";
+  let total = 0;
+
+  if (cartArr.length === 0) {
+    cartContainer.innerHTML = `<tr><td colspan="4" style="text-align:center;">Your cart is empty.</td></tr>`;
+    totalContainer.textContent = "";
+    return;
+  }
+
+  cartArr.forEach((item, idx) => {
+  const itemTotal = item.price * item.quantity;
+  total += itemTotal;
+  const tr = document.createElement("tr");
+  tr.innerHTML = `
+    <td style="padding:8px; text-align:center;">
+      <img src="${item.image}" alt="${item.name}" style="width:60px;vertical-align:middle;border-radius:6px;margin-right:10px;" />
+      <strong>${item.name}</strong>
+    </td>
+    <td style="padding:8px; text-align:center;">$${item.price.toFixed(2)}</td>
+    <td style="padding:8px; text-align:center;">
+      <select onchange="updateSize('${item.name}', this.value)" style="padding:4px 8px; border-radius:6px;">
+        <option value="S" ${item.size === 'S' ? 'selected' : ''}>S</option>
+        <option value="M" ${item.size === 'M' ? 'selected' : ''}>M</option>
+        <option value="L" ${item.size === 'L' ? 'selected' : ''}>L</option>
+      </select>
+    </td>
+    <td style="padding:8px; text-align:center;">
+      <input type="number" min="1" value="${item.quantity}" style="width:50px;text-align:center;" onchange="updateQuantity('${item.name}', this.value, this.parentNode.parentNode.querySelector('select').value)">
+    </td>
+    <td style="padding:8px; text-align:center;">$${itemTotal.toFixed(2)}</td>
+  `;
+  cartContainer.appendChild(tr);
+});
+  totalContainer.textContent = `Total: $${total.toFixed(2)}`;
+}
+  // Checkout
+  function submitOrder() {
+    const address = document.getElementById("address").value;
+    const card = document.getElementById("card").value;
+    const phone = document.getElementById("phone").value;
+
+    if (!address || !card || !phone) {
+      alert("Please fill out all fields.");
+      return;
+    }
+
+    alert("Payment successful! Thank you for your order.");
+    localStorage.removeItem("cart"); // Clear cart
+    showPage('home');
+  }
+
+  // Render cart if user refreshes on cart page
+  document.addEventListener("DOMContentLoaded", function() {
+    if (document.getElementById("cart").classList.contains("active")) {
+      renderCart();
+    }
+  });
+
+  // Update size
+  function updateSize(name, newSize) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart = cart.map(item => {
+    if (item.name === name) {
+      return { ...item, size: newSize };
+    }
+    return item;
+  });
+  localStorage.setItem("cart", JSON.stringify(cart));
+  renderCart();
+  }
+
+  function updateQuantity(name, qty) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  qty = parseInt(qty);
+  // Remove all items with this name
+  cart = cart.filter(item => item.name !== name);
+  // Add back the correct quantity
+  const product = JSON.parse(localStorage.getItem("cart")).find(item => item.name === name);
+  for (let i = 0; i < qty; i++) {
+    cart.push({ name: product.name, price: product.price, image: product.image });
+  }
+  localStorage.setItem("cart", JSON.stringify(cart));
+  renderCart();
+ }
+ function addToCart(name, price, image) {
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({ name, price, image, size: 'M' }); // Default to M
+  localStorage.setItem("cart", JSON.stringify(cart));
+  showPage('cart');
+ }
+</script>
+</body>
+</html>
